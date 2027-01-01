@@ -1,4 +1,5 @@
 # Azure Double factory plugin
+<!-- Fork rehearsal of pull request labeling. -->
 
 The factory plugin is for contributors. You do not need it to use the emulator.
 

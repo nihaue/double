@@ -1,4 +1,5 @@
 //! The Azure Key Vault secrets data-plane provider.
+//! Fork rehearsal of pull request labeling.
 //!
 //! The [Key Vault secrets provider](https://github.com/Azure/double/blob/main/docs/services/key-vault/README.md) keeps versioned secret
 //! state and serves local authority discovery and bearer validation. It reads the runtime's shared

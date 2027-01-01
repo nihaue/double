@@ -1,4 +1,5 @@
 # Azure Double portal
+<!-- Fork rehearsal of pull request labeling. -->
 
 The Azure Double portal is the local browser view of Azure Double. Use it to inspect runtime status and work with the emulated services. [Start only the portal](#start-the-portal) to open its local pages, or [start Azure Double](start-azure-double.md) to run the portal and the service listeners together.
 
